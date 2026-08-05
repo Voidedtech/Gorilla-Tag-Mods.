@@ -1,4 +1,4 @@
-These mods are so i can get a direct download link for them all full credits to the people that made them and the people i got them from these people may not be the original creators these are just these people i got them from!
+These mods are so I can get a direct download link for them all full credits to the people that made them and the people I got them from these people may not be the original creators these are just these people I got them from!
 
 Board bibles - Doublegold88
 
